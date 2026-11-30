@@ -1,9 +1,20 @@
 # 1) Ask the user to enter the number of electricity units consumed and store it in `units`.
-
+units=int(input ("enter the number of units consumed: "))
 # 2) Use if–elif–else to decide the cost based on `units`:
 #    - If `units` is less than 50:
+if units< 50:
+    amount=units*2.60
+    surcharge=25
 #      Set `amount` as units × 2.60 and set `surcharge` as 25.
 #    - Else if `units` is 100 or less:
+elif units<=100:
+    amount=130+(units-50)*3.25
+    surcharge=35
+else:
+    amount=130+162.5+(units-100)*5.26
+    surcharge=45
+total=amount+surcharge
+print("electricity bill=",total)
 #      Set `amount` as (cost for first 50 units) + (remaining units × 3.25)
 #      Set `surcharge` as 35.
 #    - Else if `units` is 200 or less:
