@@ -1,32 +1,19 @@
-# 1) Store values in `a`, `b`, and `c`.
-a=10
-b=12
-c=12
+# 1) Ask the user to enter the number of electricity units consumed and store it in `units`.
 
-# 2) Check if `a` is not equal to `b` using `!=` and print the result (True/False).
-print(not(a==b))
+# 2) Use if–elif–else to decide the cost based on `units`:
+#    - If `units` is less than 50:
+#      Set `amount` as units × 2.60 and set `surcharge` as 25.
+#    - Else if `units` is 100 or less:
+#      Set `amount` as (cost for first 50 units) + (remaining units × 3.25)
+#      Set `surcharge` as 35.
+#    - Else if `units` is 200 or less:
+#      Set `amount` as (cost for first 50 units) + (cost for next 50 units) + (remaining units × 5.26)
+#      Set `surcharge` as 45.
+#    - Else (units more than 200):
+#      Set `amount` as (cost for first 50) + (next 50) + (next 100) + (remaining units × 8.45)
+#      Set `surcharge` as 75.
 
+# 3) Calculate the final bill:
+#    total = amount + surcharge
 
-# 3) Check if `b` is not equal to `c` using `!=` and print the result (True/False).
-print(not (b==c))
-# 4) Store two strings in `a` and `b`.
-a="python"
-# 5) If `a` is not equal to `b`, print a message saying they are different.
-b="coding"
-# 6) Store new numeric values in `a` and `b`.
-if not(a==b):
-    print(a,"and",b,"are diffrent")
-# 7) Check this condition: (a equals 1) is not the same as (b equals 5).
-#    - If exactly one of these comparisons is True, the condition becomes True.
-#    - If the condition is True, print "Hello".
-a=4
-b=5
-if not((a==1)==(b==5)):
-    print("hello")
-# 8) Take an integer input from the user and store it in `a`.
-a=int(input("enter a number"))
-# 9) Check if `a` is not divisible by 2 (remainder is not 0).
-#    - If true, print that `a` is not an even number (it is odd).
-if not(a%2==0):
-    print("it is an odd number")
-    
+# 4) Print the electricity bill (`total`) in 2 decimal places.

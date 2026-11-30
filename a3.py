@@ -1,27 +1,20 @@
-# 1) Ask the user to enter their height in centimeters and store it in `height`.
-height=float(input("enter the height"))
-weight=float(input("enter the weight"))
+# 1) Display a menu asking the user to select a ride:
+#    - 1 for Bike
+#    - 2 for Car
 
-# 2) Ask the user to enter their weight in kilograms and store it in `weight`.
+# 2) Take the user’s input and store it in `choice`.
 
+# 3) If `choice` is 1 (Bike):
+#    a) Show bike options (Scooty / Scooter)
+#    b) Take the user’s input for bike type and store it in `choice2`
+#    c) If `choice2` is 1, print "you have selected scooty"
+#       Else, print "you have selected scooter"
 
-# 3) Calculate BMI using the formula:
-#    BMI = weight ÷ (height in meters)²
-#    (Convert height from cm to meters by dividing by 100.)
-#    Store the result in `BMI`.
-BMI=weight/(height/100)**2
-# 4) Print the BMI value.
-print("BMI=",BMI)
-# 5) Use if–elif–else to decide the BMI category:
-#    - If BMI is 18.4 or less → print "underweight"
-#    - Else if BMI is 24.9 or less → print "healthy"
-#    - Else if BMI is 29.9 or less → print "over weight"
-#    - Else if BMI is 34.9 or less → print "severely over weight"
-#    - Else if BMI is 39.9 or less → print "obese"
-#    - Else → print "severely obese"
-if BMI <= 18.4:
-    print("you are underweight")
-elif BMI<=24.9:
-   print("you are healthy")
-else:
-    print("you are severly obese")
+# 4) Else if `choice` is 2 (Car):
+#    a) Show car options (Sedan / XUV)
+#    b) Take the user’s input for car type and store it in `choice3`
+#    c) If `choice3` is 1, print "you have selected sedan"
+#       Else, print "you have selected XUV"
+
+# 5) Else (if `choice` is not 1 or 2):
+#    Print "Wrong choice!"

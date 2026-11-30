@@ -1,31 +1,19 @@
-# 1) Store values in `a`, `b`, and `c`.
-a=10
-b=12
-c=0
-
-# 2) Check an AND condition using `a and b and c`:
-#    - This becomes True only if all three values are treated as True.
-#    - If the condition is True, print the “all true” message.
-#    - Otherwise, print the “at least one false” message.
-if a and  b and c :
-    print ("all the numbers have bolean values as true")
+# 1) Ask the student if they had a medical cause and store the answer in `medical_cause`.
+#    (Also clean the input so it becomes either 'Y' or 'N'.)
+medical_cause=input("did you have a medical cause(Y/N) ").strip().upper()
+# 2) If `medical_cause` is 'Y':
+#    - Print that the student is allowed to attend the exam.
+if medical_cause== 'Y':
+    print("you are allowed")
 else:
-    print ("at least one number has bolean value as false")
-# 3) Re-assign (change) new values to `a`, `b`, and `c` for the next checks.
-a=10
-b=-10
-c=0
-# 4) Check an OR condition: `a > 0 or b > 0`
-#    - If at least one of them is greater than 0, print the “either is greater than 0” message.
-#    - Otherwise, print the “no number is greater than 0” message.
-if a > 0 or b > 0:
-    print ("either of the number greater than 0")
-else:
-    print("no number is greater than 0")
-# 5) Check another OR condition: `b > 0 or c > 0`
-#    - If at least one of them is greater than 0, print the “either is greater than 0” message.
-#    - Otherwise, print the “no number is greater than 0” message.
-if b > 0 or c > 0 :
-   print("either of the number greater than 0")
-else:
-    print("no number is greater than 0")
+    atten=int(input("enter the students attendance"))
+    if atten >= 75:
+        print("allowed")
+    else:
+        print("not allowed")
+# 3) Otherwise (medical_cause is 'N'):
+#    a) Ask for the student’s attendance percentage and store it in `atten`.
+#    b) If `atten` is 75 or more:
+#       - Print "Allowed"
+#    c) Else:
+#       - Print "Not allowed"
