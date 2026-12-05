@@ -1,19 +1,12 @@
-# 1) Ask the student if they had a medical cause and store the answer in `medical_cause`.
-#    (Also clean the input so it becomes either 'Y' or 'N'.)
-medical_cause=input("did you have a medical cause(Y/N) ").strip().upper()
-# 2) If `medical_cause` is 'Y':
-#    - Print that the student is allowed to attend the exam.
-if medical_cause== 'Y':
-    print("you are allowed")
-else:
-    atten=int(input("enter the students attendance"))
-    if atten >= 75:
-        print("allowed")
-    else:
-        print("not allowed")
-# 3) Otherwise (medical_cause is 'N'):
-#    a) Ask for the student’s attendance percentage and store it in `atten`.
-#    b) If `atten` is 75 or more:
-#       - Print "Allowed"
-#    c) Else:
-#       - Print "Not allowed"
+# 1) Ask the user to enter a number and store it in `n`.
+n=int(input("enter a number: "))
+# 2) Set `sum` to 0.
+#    (This will store the running total.)
+sum=0
+# 3) Use a `for` loop from 1 to `n` (inclusive):
+#    - In each step, add the current value of `i` to `sum`.
+for i in range(1, n+1):
+    sum += i
+# 4) After adding, print the current value of `sum`.
+#    (So the user can see how the sum increases step by step.)
+print("The sum of numbers from 1 to", n, "is:", sum)
