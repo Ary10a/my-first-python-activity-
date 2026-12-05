@@ -1,40 +1,8 @@
-# 1) Display a menu asking the user to select a ride:
-#    - 1 for Bike
-#    - 2 for Car
-print("Select a ride:")
-print("1. Bike")
-print("2. Car")
-# 2) Take the user’s input and store it in `choice`.
-choice=int(input("Enter your choice: "))
-# 3) If `choice` is 1 (Bike):
-#    a) Show bike options (Scooty / Scooter)
-#    b) Take the user’s input for bike type and store it in `choice2`
-#    c) If `choice2` is 1, print "you have selected scooty"
-#       Else, print "you have selected scooter"
-if choice==1:
-    print("Bike options:")
-    print("1. Scooty")
-    print("2. Scooter")
-    choice2=int(input("Enter your choice: "))
-    if choice2==1:
-        print("you have selected scooty")
-    else:
-        print("you have selected scooter")
-# 4) Else if `choice` is 2 (Car):
-#    a) Show car options (Sedan / XUV)
-#    b) Take the user’s input for car type and store it in `choice3`
-#    c) If `choice3` is 1, print "you have selected sedan"
-#       Else, print "you have selected XUV"
-elif choice==2:
-    print("Car options:")
-    print("1. Sedan")
-    print("2. XUV")
-    choice3=int(input("Enter your choice: "))
-    if choice3==1:
-        print("you have selected sedan")
-    else:
-        print("you have selected XUV")
-# 5) Else (if `choice` is not 1 or 2):
-#    Print "Wrong choice!"
-else:
-    print("Wrong choice!")
+# 1) Ask the user to enter a number (greater than 1) and store it in `n`.
+n=int(input("enter a number  greater than 1: "))
+# 2) Print a message saying you will display numbers from `n` down to 1.
+print("you will diplay numbers from ",n,"down to 1")
+# 3) Use a `for` loop that starts from `n`, goes down to 1, and decreases by 1 each time.
+for i in range (n,0,-1):
+# 4) Inside the loop, print the current value of `i` (so numbers appear in reverse order).
+   print(i)
