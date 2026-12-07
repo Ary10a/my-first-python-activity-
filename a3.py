@@ -1,8 +1,16 @@
-# 1) Ask the user to enter a number (greater than 1) and store it in `n`.
-n=int(input("enter a number  greater than 1: "))
-# 2) Print a message saying you will display numbers from `n` down to 1.
-print("you will diplay numbers from ",n,"down to 1")
-# 3) Use a `for` loop that starts from `n`, goes down to 1, and decreases by 1 each time.
-for i in range (n,0,-1):
-# 4) Inside the loop, print the current value of `i` (so numbers appear in reverse order).
-   print(i)
+# 1) Ask the user to enter a number and store it in `num`.
+
+# 2) Set `sum` to 0.
+#    (This will store the total of the cubes of each digit.)
+
+# 3) Copy `num` into `temp`.
+#    (We will change `temp` while checking digits, but we must keep `num` unchanged.)
+
+# 4) Repeat while `temp` is greater than 0:
+#    a) Find the last digit of `temp` and store it in `digit`.
+#    b) Add (digit × digit × digit) to `sum`.
+#    c) Remove the last digit from `temp` so you can move to the next digit.
+
+# 5) After the loop, compare `num` and `sum`:
+#    - If they are the same, print: `num` is an Armstrong number.
+#    - Otherwise, print: `num` is not an Armstrong number.

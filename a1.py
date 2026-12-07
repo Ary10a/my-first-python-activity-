@@ -1,12 +1,16 @@
-# 1) Ask the user to enter a number and store it in `n`.
-n=int(input("enter a number: "))
-# 2) Set `sum` to 0.
+# 1) Ask the user to enter the number of terms and store it in `n`.
+n=int(input("enter the number of terms: "))
+# 2) Initialize `sum` to 0.
 #    (This will store the running total.)
 sum=0
-# 3) Use a `for` loop from 1 to `n` (inclusive):
-#    - In each step, add the current value of `i` to `sum`.
-for i in range(1, n+1):
-    sum += i
-# 4) After adding, print the current value of `sum`.
-#    (So the user can see how the sum increases step by step.)
-print("The sum of numbers from 1 to", n, "is:", sum)
+# 3) Initialize `i` to 1.
+#    (This is the first number we will add.)
+i=1
+# 4) Repeat while `i` is less than or equal to `n`:
+#    a) Add `i` to `sum`.
+#    b) Increase `i` by 1 to move to the next number.
+while i<=n:
+    sum+=i
+    i+=1
+# 5) After the loop ends, print the final value of `sum`.
+print("the sum of the first ",n," values are: ",sum)

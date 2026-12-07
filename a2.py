@@ -1,14 +1,9 @@
-# 1) Ask the user to enter a word or sentence and store it in `string`.
-string = input("enter a word or a sentance:")
-# 2) Create an empty string called `string2`.
-#    (This will store the reversed version.)
-string2=""
-# 3) Loop through each character `i` in `string`:
-#    - Add the character `i` in front of `string2`
-#    - This builds the reversed string step by step.
-for i in string:
-    string2 = i+string2
-# 4) Print the original string (`string`).
-print("the original string is:", string)
-# 5) Print the reversed string (`string2`).
-print("the reversed string is:", string2)
+# 1) Set `i` to 0.
+
+# 2) Start a loop that keeps running as long as `i` is less than or equal to 0.
+
+# 3) Inside the loop, print: "I WILL RUN FOREVER"
+
+# 4) Notice: `i` is never changed inside the loop.
+#    That means `i` stays 0 forever, so the condition (i <= 0) stays true forever.
+#    So the loop never stops (infinite loop).
