@@ -1,23 +1,31 @@
-# 1) Ask the user to enter a number and store it in `num`.
-num=int(input("enter a number:"))
-# 2) Set `sum` to 0.
-#    (This will store the total of the cubes of each digit.)
-sum=0
-# 3) Copy `num` into `temp`.
-#    (We will change `temp` while checking digits, but we must keep `num` unchanged.)
-temp=num
-# 4) Repeat while `temp` is greater than 0:
-#    a) Find the last digit of `temp` and store it in `digit`.
-#    b) Add (digit × digit × digit) to `sum`.
-#    c) Remove the last digit from `temp` so you can move to the next digit.
-while temp>0:
-    digit=temp%10
-    sum+=digit**3
-    temp//=10
-# 5) After the loop, compare `num` and `sum`:
-#    - If they are the same, print: `num` is an Armstrong number.
-#    - Otherwise, print: `num` is not an Armstrong number.
-if num==sum:
-    print(num,"is an armstrong number")
-else:
-    print(num,"is not an armstrong number")
+# 1) Take an integer input from the user and store it in `num`.
+#    Also copy the same value into `t` for digit counting.
+
+# 2) Initialize `numLen = 0` to count the number of digits.
+
+# 3) Count the digits using a loop:
+#    a) Repeat while `t > 0`
+#    b) Increase `numLen` by 1 each time
+#    c) Remove the last digit of `t` using `t = int(t/10)`
+
+# 4) Check if the number has at least 4 digits:
+#    If `numLen >= 4`, continue to find the middle digits.
+#    Otherwise, print: "It's not a 4 or more than 4-digit number!"
+
+# 5) If the number has 4 or more digits:
+#    a) Set `numLen = int(numLen/2)` to locate the middle positions
+#    b) Initialize `chk = 0` to track the digit index while extracting digits
+
+# 6) Extract digits from right to left:
+#    a) Repeat while `num > 0`
+#    b) Get the last digit using `rem = num % 10`
+#    c) If `chk == numLen`, store this digit as `midOne`
+#    d) Else if `chk == (numLen - 1)`, store this digit as `midTwo`
+#    e) Remove the last digit using `num = int(num/10)`
+#    f) Increase `chk` by 1
+
+# 7) Multiply the two middle digits:
+#    `prod = midOne * midTwo`
+
+# 8) Print the product in the required format:
+#    "Product of Mid digits (midOne * midTwo) = prod"
